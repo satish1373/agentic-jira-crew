@@ -1,0 +1,27 @@
+[
+  {
+    "id": "a8901f2d-c97a-4301-a29f-365b4e804b8e",
+    "text": "Set up call with Coppel",
+    "completed": false,
+    "created_at": "2025-09-05T03:22:08.533885",
+    "category": "Learning",
+    "priority": "Medium"
+  },
+  {
+    "id": "109c255e-ca8c-432c-97be-9d0e4f4a0845",
+    "text": "Set up meeting with Guardrails",
+    "completed": false,
+    "created_at": "2025-09-05T04:50:26.214802",
+    "category": "Personal",
+    "priority": "Medium"
+  },
+  {
+    "id": "55fbaa87-499b-4ac3-96d4-a65c39a477ca",
+    "text": "Set up meeting with Arize AI",
+    "completed": false,
+    "created_at": "2025-09-05T04:51:07.006342",
+    "category": "Work",
+    "priority": "High",
+    "due_date": "2025-09-04"
+  }
+]
